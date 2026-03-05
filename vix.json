@@ -1,0 +1,28 @@
+{
+  "name": "oauth2",
+  "namespace": "gk",
+  "version": "0.1.0",
+  "type": "header-only",
+  "include": "include",
+  "license": "MIT",
+  "description": "Minimal header-only OAuth2 helpers for token flows such as client credentials and refresh tokens.",
+  "keywords": [
+    "oauth2",
+    "authentication",
+    "authorization",
+    "token",
+    "client-credentials",
+    "refresh-token",
+    "security",
+    "cpp",
+    "header-only",
+    "vix"
+  ],
+  "repository": "https://github.com/Gaspardkirira/oauth2",
+  "authors": [
+    {
+      "name": "Gaspard Kirira",
+      "github": "Gaspardkirira"
+    }
+  ]
+}
